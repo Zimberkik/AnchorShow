@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.zim.anchorshow.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["VelocityPacketMixin", "ExternalVelocityMixin", "LookLockMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

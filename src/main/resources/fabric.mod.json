@@ -1,0 +1,21 @@
+﻿{
+  "schemaVersion": 1,
+  "id": "anchorshow",
+  "version": "${version}",
+  "name": "Anchor Show",
+  "description": "Шоу якорей возрождения по кругу: якорь -> заряд светокамнем -> светокамень-защита -> взрыв -> следующая сторона. По шагу за тик, анти-кнокбек, сопротивление 255.",
+  "authors": ["Zim"],
+  "license": "MIT",
+  "icon": "assets/anchorshow/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.zim.anchorshow.AnchorShowClient"]
+  },
+  "mixins": ["anchorshow.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~${mcver}",
+    "java": ">=21"
+  }
+}
