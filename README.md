@@ -106,3 +106,6 @@ gradle build -Pmcver=1.21.4
 
 Готовые jar'ы: `build/libs/anchorshow-1.16.1+<версия>.jar`.
 Мод кладётся в `<инстанс>\minecraft\mods` (Prism держит игру в подпапке `minecraft`).
+## Лицензия
+
+MIT — делай что хочешь, только сохраняй копирайт. См. [LICENSE](LICENSE).
